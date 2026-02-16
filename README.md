@@ -9,7 +9,7 @@ I work with ARM64/ARM64e, iOS/macOS internals, boot chains, UEFI, and firmware-l
 I am interested in vulnerability exploitation primitives and general program implementation, memory protection (PAC, MMU), and attack surfaces, starting with framework implementation.
 This profile contains research notes, progress reports, experimental implementations, and tools related to security and system analysis.
 
-My programming languages: Python, ASAM ARM 64, C, and Swift.
+My programming languages: Python, ASM ARM 64, C, and Swift.
 
 My tools: Ghidra, IDA pro, binary ninja, wireshark, hopper, and others.
 
